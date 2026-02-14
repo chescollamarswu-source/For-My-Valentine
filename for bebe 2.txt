@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Rene 💕</title>
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(to bottom, #92d2f7, #d4f2fa);
+    font-family: 'Times New Roman', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .box {
+    background: #8bcef7;
+    width: 420px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+  }
+
+  h2 {
+    color: #3fb4fc;
+    margin-bottom: 10px;
+  }
+
+  .feelings button {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 12px;
+    background: #58befc;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  .feelings button:hover {
+    background: #43cdf7;
+  }
+
+  .letter {
+    display: none;
+    margin-top: 15px;
+    font-size: 15px;
+    color: #333;
+    text-align: left;
+    line-height: 1.6;
+  }
+
+  .back {
+    margin-top: 15px;
+    background: #aaa;
+  }
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2 id="title">How are you feeling right now, bebe ko?</h2>
+
+  <div class="feelings" id="feelings">
+    <button onclick="showLetter('sad')">😢 Sad</button>
+    <button onclick="showLetter('nangluod')">🥺 Nangluod</button>
+    <button onclick="showLetter('happy')">😊 Happy</button>
+    <button onclick="showLetter('miss')">💭 Misses You</button>
+    <button onclick="showLetter('mad')">😠 Mad</button>
+    <button onclick="showLetter('overwhelmed')">😵 Overwhelmed</button>
+    <button onclick="showLetter('scared')">😟 Scared</button>
+  </div>
+
+  <div class="letter" id="letter"></div>
+  <button class="back" id="backBtn" onclick="goBack()" style="display:none;">← Back</button>
+</div>
+
+<script>
+function showLetter(feeling) {
+  const letters = {
+    sad: `Hiiii bebee,
+
+Awwiee Why naman sad akong bebe? I'm gonna hug you owkay? But virtually lang sa hehe.
+Whatever it is, mahal ko, I want you to know that you don’t have to carry it all alone, I'm here po oh.
+I might not be there physically, but my heart is always beside you, and I will always wish na naa ko there with you.
+It’s okay to cry, to pause, to feel everything.
+I’m proud of you for surviving days that feel heavy, like right now po.
+I love you always, mahal ko!! MWAHHH!!`,
+
+    nangluod: `Hey,
+
+Is my bebe owkay?? Nangluod akong bebe ron? Awiee... 
+I'm so sorry, my love!! I made you feel that way po. 
+Tell me what's bothering you langga,
+so I can change for the better po, and be better for you.
+Take your time po if wala ikaw sa mood, I'll understand po. 
+I love you, bebe! Mwa!!! Huggiess for my palangga nako!!`,
+
+    happy: `Hi lovelove 😊,
+
+Happy akong wifeyy woww!! Seeing you happy makes me happy rin bebe.
+I hope you’re smiling right now or celebrating because you really deserve that happiness.
+Please remember this feeling on tough days, bebe.
+I will always be here, and happy for you!
+I love you so much po!`,
+
+    miss: `Hi Mahal ko,
+
+Namiss na ako ng mamu? Awww, I MISS YOU MOREE BEBE!!
+I wanna sniff you so baddd pareha ni Willow hehe.
+I hope magkita na ta balik lovelovee coz I know you miss me na rin.
+I LOVEE YOU AND I MISS YOU PO!!
+I'll give you tons of kisses and hugs ig kita nato balik. MWAAAH!`,
+
+    mad: `Hey bebe,
+
+If you’re mad, I want you to know it’s okay.
+Your feelings are valid bebe.
+Take your time, breathe, and don’t rush yourself.
+I’m here to listen whenever you’re ready po, just chat me lang ha.
+I love you even in hard moments. Mwahhh, I lovee youuu!`,
+
+    overwhelmed: `Hellooo mahal ko,
+
+Does everything feels too much right now po? If it does, pause for a moment.
+You don’t need to solve everything today, my love.
+Take one breath at a time.
+I believe in you, even when you don’t.
+I’m right here, cheering for you.
+I know you can do it bebe but getting a pause is okay, owkay? hehehe.
+I LOVEE YOUUU MAHAL KO!!`,
+
+    scared: `Hi bebe,
+
+Are you scared po? Wawa naman akong bebe.
+But you know what bebe,
+You are stronger than you think.
+Whatever you’re facing, you don’t have to face it alone, because I'm always here lang po.
+I love you, and I got you, Mwa!`
+  };
+
+  document.getElementById("feelings").style.display = "none";
+  document.getElementById("title").innerText = "A letter just for my lovelovee 💌";
+  document.getElementById("letter").innerText = letters[feeling];
+  document.getElementById("letter").style.display = "block";
+  document.getElementById("backBtn").style.display = "block";
+}
+
+function goBack() {
+  document.getElementById("feelings").style.display = "block";
+  document.getElementById("title").innerText = "How are you feeling right now?";
+  document.getElementById("letter").style.display = "none";
+  document.getElementById("backBtn").style.display = "none";
+}
+</script>
+
+</body>
+</html>
